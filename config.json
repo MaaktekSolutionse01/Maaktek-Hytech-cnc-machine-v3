@@ -1,0 +1,38 @@
+{    
+    "apache_port": 80,
+    "api_path": "/dnc/api.php",    
+    "mqtt_port": 1883,
+    "mqtt_topic": "hytech/machine",
+    "mqtt_heartbeat_topic": "hytech/machine",   
+    "debug_mode": false, 
+	"use_hsv_only": true,
+    "sample_interval": 1,
+    "presence_threshold": 0.005,
+    "camera_settings": {
+        "exposure_time": 5000,
+        "analogue_gain": 0.8,
+        "colour_gains": [
+            1.5,
+            1.5
+        ]
+    },
+	"machine_name": "CNC-001", 
+   "mqtt_host": "192.168.1.19", 
+   "apache_host": "192.168.1.19", 
+   "mc_id": "1",
+ "calibration": {
+"red": {"h_mean": 120, "s_mean": 255, "v_mean": 125}, 
+"yellow": {"h_mean": 102, "s_mean": 255, "v_mean": 129}, 
+"green": {"h_mean": 71, "s_mean": 255, "v_mean": 147} 
+},
+    "color_bands": {"red": [[105,135]], 
+ "yellow": [[92,112]], 
+ "green": [[56,86]]}
+,
+    "color_behaviors": {
+"red": {"running": "red", "flapping": "red"}, 
+"green": {"running": "green", "flapping": "yellow"}, 
+"yellow": {"running": "yellow", "flapping": "yellow"} 
+}
+
+}

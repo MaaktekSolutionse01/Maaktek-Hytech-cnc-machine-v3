@@ -1,0 +1,10 @@
+[Unit]
+Description=LCD Boot Display
+After=local-fs.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/sbin/ecoedge/lcd_boot.py
+
+[Install]
+WantedBy=multi-user.target

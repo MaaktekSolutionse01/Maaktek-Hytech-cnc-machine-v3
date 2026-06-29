@@ -1,0 +1,15 @@
+[Unit]
+Description=HyTech MQTT to Database Bridge
+After=network-online.target mariadb.service apache2.service mosquitto.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=hytech
+WorkingDirectory=/usr/sbin/ecoedge
+ExecStart=/usr/bin/python3 /usr/sbin/ecoedge/lcd1602.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

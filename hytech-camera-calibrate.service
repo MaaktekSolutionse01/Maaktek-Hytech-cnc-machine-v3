@@ -1,0 +1,16 @@
+[Unit]
+Description=HyTech Camera Stacklight Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=hytech
+WorkingDirectory=/usr/sbin/ecoedge
+ExecStart=/usr/bin/python3 /usr/sbin/ecoedge/calibrate_camera.py
+Restart=on-failure
+RestartSec=10
+StartLimitInterval=0
+
+[Install]
+WantedBy=multi-user.target
